@@ -9,7 +9,7 @@ class GeminiClient:
         # The official google-genai SDK automatically pulls the GEMINI_API_KEY env variable.
         # We enforce using the standard fast coding model: gemini-2.5-flash
         self.client = genai.Client()
-        self.model_name = "gemini-2.5-flash"
+        self.model_name = "gemini-3.1-flash-lite" #"gemini-2.5-flash"
 
     def _convert_to_sdk_contents(self, history: List[Dict[str, Any]]) -> List[types.Content]:
         """
